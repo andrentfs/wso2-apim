@@ -1,0 +1,14 @@
+{
+  "name": "wso2-apim",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Curso interativo e bilíngue de WSO2 API Manager 4.7 para as certificações API Manager Developer V4 e Practitioner V4",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
