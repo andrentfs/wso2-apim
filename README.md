@@ -54,6 +54,7 @@ assets/js/lessons/             # uma lição por arquivo, texto em {pt, en}
 assets/js/exam/                # domínios (pesos das duas provas), questões, sorteio e simulado (hard/ = banco difícil)
 tests/                         # node --test
 docs/adr/                      # decisões de arquitetura
+docs/FONTES.md                 # fatos conferidos na documentação oficial e pendências
 ```
 
 ## Publicar
